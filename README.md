@@ -42,7 +42,7 @@ instructions), install the
 run:
 
 ```bash
-gsutil -m cp -R gs://rxr-data .
+gcloud storage cp --recursive gs://rxr-data .
 ```
 
 Using `-m` gsutil downloads using multi-threading and multi-processing, using a
@@ -261,7 +261,7 @@ the `timed_instruction`.
 Download command (downloads 18.6GB):
 
 ```bash
-gsutil -m cp -R gs://rxr-data/pose_traces .
+gcloud storage cp --recursive gs://rxr-data/pose_traces .
 ```
 
 Individual pose traces can be downloaded via URL: *
@@ -295,7 +295,7 @@ Field descriptions:
 Download command (downloads 142.5GB):
 
 ```bash
-gsutil -m cp -R gs://rxr-data/text_features .
+gcloud storage cp --recursive gs://rxr-data/text_features .
 ```
 
 Individual text features can be downloaded via URL: *
